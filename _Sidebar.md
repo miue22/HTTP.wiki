@@ -6,10 +6,11 @@
       - [캐시](Cache)
       - [통합점](Integration-Points)
       - [웹 로봇](Web-Robot)
-      - [HTTP 2.0](HTTP2.0)
+      - HTTP 2.0
     - 3부 : 식별, 인가, 보안
       - [식별과 쿠키](Cookie)
       - [기본 인증](Auth)
       - 다이제스트 인증
+      - [보안 HTTP](HTTP-Secure)
     - 4부 : 엔터티, 인코딩, 국제화
     - 5부 : 콘텐츠 발행 및 배포
